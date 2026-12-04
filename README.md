@@ -126,8 +126,6 @@ else:
 ```
 </p>
 
-## Output
-<img width="663" height="268" alt="image" src="https://github.com/user-attachments/assets/506b668e-6c3d-4431-b991-6b2cda9d9026" />
 
 <hr>
 <h2>Output:</h2>
