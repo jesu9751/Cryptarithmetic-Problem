@@ -1,6 +1,6 @@
 <h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
-<h3>Name: Mohamed Sameem  </h3>
-<h3>Register Number: 212225040242    </h3>
+<h3>Name: Jesu Joyal J  </h3>
+<h3>Register Number: 212225040154    </h3>
 <H3>Aim:</H3>
 <p>
     To solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
@@ -128,7 +128,8 @@ else:
 <hr>
 <h2>Output:</h2>
 
-![Output](output.png)
+<img width="663" height="268" alt="image" src="https://github.com/user-attachments/assets/337708d0-6c69-45eb-9c2e-50e8fdf111bf" />
+
 
 <h2>Result:</h2>
 <p> Thus a Cryptarithmetic Problem was solved using Python successfully</p>
